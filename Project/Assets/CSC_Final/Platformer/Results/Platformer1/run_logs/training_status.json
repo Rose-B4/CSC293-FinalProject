@@ -1,0 +1,29 @@
+{
+    "Platformer": {
+        "checkpoints": [
+            {
+                "steps": 100020,
+                "file_path": "results\\Platformer1\\Platformer\\Platformer-100020.onnx",
+                "reward": 30.762638092041016,
+                "creation_time": 1745950945.8285742,
+                "auxillary_file_paths": [
+                    "results\\Platformer1\\Platformer\\Platformer-100020.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 100020,
+            "file_path": "results\\Platformer1\\Platformer.onnx",
+            "reward": 30.762638092041016,
+            "creation_time": 1745950945.8285742,
+            "auxillary_file_paths": [
+                "results\\Platformer1\\Platformer\\Platformer-100020.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.2.2+cu121"
+    }
+}

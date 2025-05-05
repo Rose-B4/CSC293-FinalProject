@@ -1,5 +1,7 @@
 # CSC293-FinalProject
 
+The write up for the project is located at: `./FP3_WriteUp.pdf`
+
 This project is HEAVILY based on the package [ml-agents](https://github.com/Unity-Technologies/ml-agents).
 
 Setup for viewing and testing:
